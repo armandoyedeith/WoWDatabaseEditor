@@ -1,0 +1,803 @@
+[
+  {
+    "id": 0,
+    "name": "CONDITION_SOURCE_TYPE_NONE",
+    "description": "Empty condition",
+    "targets": {
+      "0": {
+        "description": "None",
+        "comment": "None"
+      }
+    }
+  },
+  {
+    "id": 1,
+    "name": "CONDITION_SOURCE_TYPE_CREATURE_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+  {
+    "id": 2,
+    "name": "CONDITION_SOURCE_TYPE_DISENCHANT_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+  {
+    "id": 3,
+    "name": "CONDITION_SOURCE_TYPE_FISHING_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+  {
+    "id": 4,
+    "name": "CONDITION_SOURCE_TYPE_GAMEOBJECT_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+  {
+    "id": 5,
+    "name": "CONDITION_SOURCE_TYPE_ITEM_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+  {
+    "id": 6,
+    "name": "CONDITION_SOURCE_TYPE_MAIL_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+  {
+    "id": 7,
+    "name": "CONDITION_SOURCE_TYPE_MILLING_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+  {
+    "id": 8,
+    "name": "CONDITION_SOURCE_TYPE_PICKPOCKETING_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+  {
+    "id": 9,
+    "name": "CONDITION_SOURCE_TYPE_PROSPECTING_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+  {
+    "id": 10,
+    "name": "CONDITION_SOURCE_TYPE_REFERENCE_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+  {
+    "id": 11,
+    "name": "CONDITION_SOURCE_TYPE_SKINNING_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+  {
+    "id": 12,
+    "name": "CONDITION_SOURCE_TYPE_SPELL_LOOT_TEMPLATE",
+    "description": "Allow loot item {entry} from {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Loot entry",
+      "description": "_loot_template.entry or reference_loot_template.entry"
+    },
+    "entry": {
+      "type": "ItemParameter",
+      "name": "Item entry",
+      "description": "_loot_template.item or reference_loot_template.item"
+    }
+  },
+
+  {
+    "id": 13,
+    "name": "CONDITION_SOURCE_TYPE_SPELL_IMPLICIT_TARGET",
+    "description": "Cast spell {entry} target",
+    "targets": {
+      "0": {
+        "description": "Potential target of the spell",
+        "comment": "Target"
+      },
+      "1": {
+        "description": "Caster of the spell",
+        "comment": "Caster"
+      }
+    },
+    "group": {
+      "type": "FlagParameter",
+      "name": "Effect mask",
+      "values": {
+        "1": {
+          "name": "EFFECT_0"
+        },
+        "2": {
+          "name": "EFFECT_1"
+        },
+        "4": {
+          "name": "EFFECT_2"
+        },
+        "8": {
+          "name": "EFFECT_3 (master)"
+        },
+        "16": {
+          "name": "EFFECT_4 (master)"
+        },
+        "32": {
+          "name": "EFFECT_5 (master)"
+        },
+        "64": {
+          "name": "EFFECT_6 (master)"
+        },
+        "128": {
+          "name": "EFFECT_7 (master)"
+        },
+        "256": {
+          "name": "EFFECT_8 (master)"
+        },
+        "512": {
+          "name": "EFFECT_9 (master)"
+        },
+        "1024": {
+          "name": "EFFECT_10 (master)"
+        },
+        "2048": {
+          "name": "EFFECT_11 (master)"
+        },
+        "4096": {
+          "name": "EFFECT_12 (master)"
+        },
+        "8192": {
+          "name": "EFFECT_13 (master)"
+        },
+        "16384": {
+          "name": "EFFECT_14 (master)"
+        },
+        "32768": {
+          "name": "EFFECT_15 (master)"
+        },
+        "65536": {
+          "name": "EFFECT_16 (master)"
+        },
+        "131072": {
+          "name": "EFFECT_17 (master)"
+        },
+        "262144": {
+          "name": "EFFECT_18 (master)"
+        },
+        "524288": {
+          "name": "EFFECT_19 (master)"
+        },
+        "1048576": {
+          "name": "EFFECT_20 (master)"
+        },
+        "2097152": {
+          "name": "EFFECT_21 (master)"
+        },
+        "4194304": {
+          "name": "EFFECT_22 (master)"
+        },
+        "8388608": {
+          "name": "EFFECT_23 (master)"
+        },
+        "16777216": {
+          "name": "EFFECT_24 (master)"
+        },
+        "33554432": {
+          "name": "EFFECT_25 (master)"
+        },
+        "67108864": {
+          "name": "EFFECT_26 (master)"
+        },
+        "134217728": {
+          "name": "EFFECT_27 (master)"
+        },
+        "268435456": {
+          "name": "EFFECT_28 (master)"
+        },
+        "536870912": {
+          "name": "EFFECT_29 (master)"
+        },
+        "1073741824": {
+          "name": "EFFECT_30 (master)"
+        },
+        "2147483648": {
+          "name": "EFFECT_31 (master)"
+        }
+      }
+    },
+    "entry": {
+      "type": "SpellParameter",
+      "name": "spell entry"
+    }
+  },
+
+  {
+    "id": 14,
+    "name": "CONDITION_SOURCE_TYPE_GOSSIP_MENU",
+    "description": "Show text {entry} from gossip {group}",
+    "targets": {
+      "0": {
+        "description": "Player for which gossip text is shown",
+        "comment": "Player"
+      },
+      "1": {
+        "description": "WorldObject providing gossip",
+        "comment": "Object"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Gossip entry",
+      "description": "gossip_menu.entry"
+    },
+    "entry": {
+      "type": "Parameter",
+      "name": "Text id",
+      "description": "gossip_menu.text_id"
+    }
+  },
+
+  {
+    "id": 15,
+    "name": "CONDITION_SOURCE_TYPE_GOSSIP_MENU_OPTION",
+    "description": "Show gossip {group} menu option {entry}",
+    "targets": {
+      "0": {
+        "description": "Player for which gossip text is shown",
+        "comment": "Player"
+      },
+      "1": {
+        "description": "WorldObject providing gossip",
+        "comment": "Object"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Gossip entry",
+      "description": "gossip_menu_option.menu_id"
+    },
+    "entry": {
+      "type": "Parameter",
+      "name": "Option id",
+      "description": "gossip_menu_option.id"
+    }
+  },
+
+  {
+    "id": 16,
+    "name": "CONDITION_SOURCE_TYPE_CREATURE_TEMPLATE_VEHICLE",
+    "description": "Allow vehicle {entry}",
+    "targets": {
+      "0": {
+        "description": "Player riding a vehicle",
+        "comment": "Player"
+      },
+      "1": {
+        "description": "Vehicle creature",
+        "comment": "Vehicle"
+      }
+    },
+    "entry": {
+      "type": "CreatureParameter",
+      "name": "Creature entry",
+      "description": "Must be vehicle"
+    }
+  },
+
+  {
+    "id": 17,
+    "name": "CONDITION_SOURCE_TYPE_SPELL",
+    "description": "Allow cast spell {entry}",
+    "targets": {
+      "0": {
+        "description": "Caster of the spell",
+        "comment": "Caster"
+      },
+      "1": {
+        "description": "Explicit target of the spell (only for spells which take object selected by caster into account)",
+        "comment": "Target"
+      }
+    },
+    "entry": {
+      "type": "SpellParameter",
+      "name": "Spell entry"
+    }
+  },
+
+  {
+    "id": 18,
+    "name": "CONDITION_SOURCE_TYPE_SPELL_CLICK_EVENT",
+    "description": "Allow spellclick on {group}, spell {entry}",
+    "targets": {
+      "0": {
+        "description": "Clicker",
+        "comment": "Clicker"
+      },
+      "1": {
+        "description": "Spellclick target (clickee)",
+        "comment": "Clickee"
+      }
+    },
+    "group": {
+      "type": "CreatureParameter",
+      "name": "creature entry"
+    },
+    "entry": {
+      "type": "SpellParameter",
+      "name": "Spell entry"
+    }
+  },
+
+  {
+    "id": 19,
+    "name": "CONDITION_SOURCE_TYPE_QUEST_AVAILABLE",
+    "description": "Let player accept quest {entry}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "entry": {
+      "type": "QuestParameter",
+      "name": "Quest entry"
+    }
+  },
+
+  {
+    "id": 21,
+    "name": "CONDITION_SOURCE_TYPE_VEHICLE_SPELL",
+    "description": "Show vehicle {group} spell {entry}",
+    "targets": {
+      "0": {
+        "description": "Player for which spell bar is shown",
+        "comment": "Player"
+      },
+      "1": {
+        "description": "Vehicle creature",
+        "comment": "Vehicle"
+      }
+    },
+    "group": {
+      "type": "CreatureParameter",
+      "name": "Creature entry"
+    },
+    "entry": {
+      "type": "SpellParameter",
+      "name": "Spell entry"
+    }
+  },
+
+  {
+    "id": 22,
+    "name": "CONDITION_SOURCE_TYPE_SMART_EVENT",
+    "description": "SMART_EVENT",
+    "targets": {
+      "0": {
+        "description":"Invoker"
+      },
+      "1": {
+        "description":"Self"
+      }
+    }
+  },
+
+  {
+    "id": 23,
+    "name": "CONDITION_SOURCE_TYPE_NPC_VENDOR",
+    "description": "Show item {entry} from vendor {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      },
+      "1": {
+        "description": "Vendor",
+        "comment": "Vendor"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Vendor entry",
+      "description": "npc_vendor.entry"
+    },
+    "entry": {
+      "type": "Parameter",
+      "name": "Item entry",
+      "description": "npc_vendor.item"
+    }
+  },
+
+  {
+    "id": 24,
+    "name": "CONDITION_SOURCE_TYPE_SPELL_PROC",
+    "description": "Aura {entry} can proc",
+    "targets": {
+      "0": {
+        "description": "Actor",
+        "comment": "Actor"
+      },
+      "1": {
+        "description": "Action target",
+        "comment": "Action target"
+      }
+    },
+    "entry": {
+      "type": "SpellParameter",
+      "name": "Spell",
+      "description": "Spell ID of aura which triggers the proc"
+    }
+  },
+
+  {
+    "id": 25,
+    "name": "CONDITION_SOURCE_TYPE_TERRAIN_SWAP",
+    "description": "Terrain swap {entry}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "entry": {
+      "type": "Parameter",
+      "name": "Terrain swap"
+    }
+  },
+
+  {
+    "id": 26,
+    "name": "CONDITION_SOURCE_TYPE_PHASE",
+    "description": "Allow phase {pram1} in zone/area {pram2}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "PhaseParameter",
+      "name": "Phase id"
+    },
+    "entry": {
+      "type": "ZoneAreaParameter",
+      "name": "Zone/Area"
+    }
+  },
+
+  {
+    "id": 27,
+    "name": "CONDITION_SOURCE_TYPE_GRAVEYARD",
+    "description": "Allow graveyard from zone {group}, entry {entry}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "ZoneAreaParameter",
+      "name": "Zone",
+      "description": ""
+    },
+    "entry": {
+      "type": "Parameter",
+      "name": "Graveyard id",
+      "description": ""
+    }
+  },
+
+  {
+    "id": 28,
+    "name": "CONDITION_SOURCE_TYPE_AREATRIGGER",
+    "description": "Allow areatrigger {group} (serverside: {entry})",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Areatrigger ID"
+    },
+    "entry": {
+      "type": "BoolParameter",
+      "name": "Is Custom"
+    }
+  },
+
+  {
+    "id": 29,
+    "name": "CONDITION_SOURCE_TYPE_CONVERSATION_LINE",
+    "description": "Limit conversation line {entry}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "entry": {
+      "type": "ConversationLineParameter",
+      "name": "Conversation line"
+    }
+  },
+
+  {
+    "id": 30,
+    "name": "CONDITION_SOURCE_TYPE_AREATRIGGER_CLIENT_TRIGGERED",
+    "description": "Limit areatrigger {entry}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "entry": {
+      "type": "AreaTriggerParameter",
+      "name": "Areatrigger"
+    }
+  },
+
+  {
+    "id": 31,
+    "name": "CONDITION_SOURCE_TYPE_TRAINER_SPELL",
+    "description": "Limit spell {entry} from trainer {group}",
+    "targets": {
+      "0": {
+        "description": "Player",
+        "comment": "Player"
+      }
+    },
+    "entry": {
+      "type": "SpellParameter",
+      "name": "Spell"
+    },
+    "group": {
+      "type": "Parameter",
+      "name": "Trainer"
+    }
+  },
+
+  {
+    "id": 32,
+    "name": "CONDITION_SOURCE_TYPE_OBJECT_ID_VISIBILITY",
+    "description": "Limit object {group}, {entry} visibility",
+    "targets": {
+      "0": {
+        "description": "Object",
+        "comment": "Object"
+      }
+    },
+    "entry": {
+      "type": "Parameter",
+      "name": "Entry"
+    },
+    "group": {
+      "type": "SwitchParameter",
+      "name": "Object type",
+      "values": {
+        "0": {"name": "TYPEID_OBJECT"},
+        "1": {"name": "TYPEID_ITEM"},
+        "2": {"name": "TYPEID_CONTAINER"},
+        "3": {"name": "TYPEID_AZERITE_EMPOWERED_ITEM"},
+        "4": {"name": "TYPEID_AZERITE_ITEM"},
+        "5": {"name": "TYPEID_UNIT"},
+        "6": {"name": "TYPEID_PLAYER"},
+        "7": {"name": "TYPEID_ACTIVE_PLAYER"},
+        "8": {"name": "TYPEID_GAMEOBJECT"},
+        "9": {"name": "TYPEID_DYNAMICOBJECT"},
+        "10": {"name": "TYPEID_CORPSE"},
+        "11": {"name": "TYPEID_AREATRIGGER"},
+        "12": {"name": "TYPEID_SCENEOBJECT"},
+        "13": {"name": "TYPEID_CONVERSATION"}
+      }
+    }
+  },
+
+  {
+    "id": 33,
+    "name": "CONDITION_SOURCE_TYPE_SPAWN_GROUP",
+    "description": "Limit spawn group {entry}",
+    "targets": {
+      "0": {
+        "description": "Object",
+        "comment": "Object"
+      }
+    },
+    "entry": {
+      "type": "Parameter",
+      "name": "Spawn group id"
+    }
+  },
+
+  {
+    "id": 34,
+    "name": "CONDITION_SOURCE_TYPE_PLAYER_CONDITION",
+    "description": "Define serverside player condition {entry}",
+    "targets": {
+      "0": {
+        "description": "Object",
+        "comment": "Object"
+      }
+    },
+    "entry": {
+      "type": "Parameter",
+      "name": "Player condition id"
+    }
+  }
+]

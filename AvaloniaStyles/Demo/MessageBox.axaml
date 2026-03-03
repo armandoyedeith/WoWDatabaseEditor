@@ -1,0 +1,15 @@
+<BaseMessageBoxWindow xmlns="https://github.com/avaloniaui"
+          xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+          xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+          xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+          xmlns:controls="clr-namespace:AvaloniaStyles.Controls;assembly=AvaloniaStyles"
+          mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+          Title="Document has been modified."
+          SizeToContent="WidthAndHeight"
+          x:Class="AvaloniaStyles.Demo.MessageBox">
+    <StretchStackPanel>
+        <Button Click="Button_OnClick">Save</Button>
+        <Button Click="Button_OnClick">Don't save</Button>
+        <Button Click="Button_OnClick">Cancel</Button>
+    </StretchStackPanel>
+</BaseMessageBoxWindow>

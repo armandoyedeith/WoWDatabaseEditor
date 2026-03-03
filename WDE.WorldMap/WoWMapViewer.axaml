@@ -1,0 +1,39 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:worldMap="clr-namespace:WDE.WorldMap"
+        xmlns:panAndZoom="clr-namespace:WDE.WorldMap.PanAndZoom;assembly=WDE.Common.Avalonia">
+    <Design.PreviewWith>
+        <worldMap:WoWMapViewer />
+    </Design.PreviewWith>
+
+    <Style Selector="worldMap|WoWMapViewer">
+        <Setter Property="Template">
+            <ControlTemplate>
+                <panAndZoom:ExtendedZoomBorder Name="ZoomBorder" Stretch="None" ZoomSpeed="1.04"
+                                               MinWidth="10" MinHeight="10" 
+                                               EnablePan="True" PanButton="Left"
+                                               Background="#001D28"
+                                               Focusable="True"
+                                               VerticalAlignment="Stretch" 
+                                               EnableConstrains="True"
+                                               MinOffsetX="{Binding #Map.TopLeftVirtual.X}"
+                                               MinOffsetY="{Binding #Map.TopLeftVirtual.Y}"
+                                               MaxOffsetX="{Binding #Map.BottomRightVirtual.X}"
+                                               MaxOffsetY="{Binding #Map.BottomRightVirtual.Y}"
+                                               TopLeft="{Binding TopLeftVirtual, Mode=OneWayToSource, RelativeSource={RelativeSource TemplatedParent}}"
+                                               BottomRight="{Binding BottomRightVirtual, Mode=OneWayToSource, RelativeSource={RelativeSource TemplatedParent}}"
+                                               ZoomX="{Binding Zoom, Mode=OneWayToSource, RelativeSource={RelativeSource TemplatedParent}}"
+                                               HorizontalAlignment="Stretch">
+                    <Panel MinWidth="10" MinHeight="10" >
+                        <worldMap:WoWMapRenderer IsVisible="{TemplateBinding RenderBackground}" 
+                                                 MinWidth="10" MinHeight="10" 
+                                                     CurrentZoom="{TemplateBinding Zoom}" 
+                                                     MapsPath="{TemplateBinding MapsPath}" 
+                                                     Map="{TemplateBinding Map}" Name="Map" />
+                        <ContentPresenter MinWidth="10" MinHeight="10" Content="{TemplateBinding Content}" />
+                    </Panel>
+                </panAndZoom:ExtendedZoomBorder>
+            </ControlTemplate>
+        </Setter>
+    </Style>
+</Styles>

@@ -1,0 +1,67 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+        <NoWarn>$(NoWarn),CS8618,CS8603,CS8629,CS8602,CS8604,CS0219,CS8600,CS0414</NoWarn>
+<!--        <WarningsAsErrors>$(WarningsAsErrors),nullable</WarningsAsErrors>-->
+    </PropertyGroup>
+    <Import Project="..\Avalonia.props" />
+    <PropertyGroup>
+        <OutputPath>..\bin\$(Configuration)\</OutputPath>
+    </PropertyGroup>
+    <Import Project="..\Module.props" />
+    
+    <Import Project="..\Rendering\lib3d.props" />
+    
+    <ItemGroup>
+        <ProjectReference Include="..\WDE.WorldMap\WDE.WorldMap.csproj" />
+        <ProjectReference Include="..\WDE.Common.Avalonia\WDE.Common.Avalonia.csproj" />
+        <ProjectReference Include="..\WDE.MpqReader\WDE.MpqReader.csproj" />
+        <ProjectReference Include="..\WDE.MVVM\WDE.MVVM.csproj" />
+        <ProjectReference Include="..\WDE.Parameters\WDE.Parameters.csproj" />
+        <PackageReference Include="Nito.AsyncEx" Version="5.1.2" />
+        <ProjectReference Include="..\Rendering\OpenGLBindings\OpenGLBindings.csproj" />
+        <ProjectReference Include="..\Rendering\TheAvaloniaOpenGL\TheAvaloniaOpenGL.csproj" />
+        <ProjectReference Include="..\Rendering\TheEngine\TheEngine.csproj" />
+        <ProjectReference Include="..\Rendering\TheMaths\TheMaths.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Update="data\*.json">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+        <None Update="data\*.frag">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </None>
+        <None Update="data\*.vert">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </None>
+        <None Update="data\*.hull">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </None>
+        <None Update="meshes\*.obj">
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="data\checker.png">
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="textures\*.png">
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+        <None Update="data\wdl.frag">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </None>
+        <None Update="data\wdl.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </None>
+        <None Update="data\wdl.vert">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </None>
+    </ItemGroup>
+
+
+</Project>
